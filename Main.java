@@ -1,0 +1,25 @@
+import java.util.ArrayList;
+
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Shape> shapes = new ArrayList<>();
+
+        shapes.add(new Rectangle(new Point(0, 0), 4, 6));
+        shapes.add(new Square(new Point(2, 2), 5));
+        shapes.add(new Circle(new Point(1, -3), 3));
+
+        System.out.println("===== THÔNG TIN HÌNH HỌC =====");
+        System.out.println("Số lượng hình đã khởi tạo: " + Shape.getCount());
+        System.out.println();
+
+        System.out.println("Danh sách chi tiết các hình:");
+        for (Shape s : shapes) {
+            System.out.println(" - " + s.getDetail());
+        }
+
+        System.out.println("\nDanh sách tâm điểm:");
+        for (Shape s : shapes) {
+            System.out.println(" - " + s.getCenterPoint());
+        }
+    }
+}
